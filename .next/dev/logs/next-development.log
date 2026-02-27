@@ -1,0 +1,40 @@
+[00:00:01.925] Server  LOG     ✓ Ready in 1197ms
+[00:11:26.548] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:16.920] Server  LOG     ✓ Compiled in 340ms
+[00:13:24.274] Server  LOG     ✓ Compiled in 32ms
+[00:14:52.198] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:29.076] Server  LOG     ✓ Compiled in 86ms
+[00:17:50.427] Server  LOG     ✓ Compiled in 54ms
+[00:18:04.359] Server  LOG     ✓ Compiled in 44ms
+[00:21:53.386] Server  LOG       Reload env: .env.local
+[00:24:03.004] Server  LOG       Reload env: .env.local
+[00:24:54.475] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:49.203] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:26:29.809] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:18.314] Server  LOG       Reload env: .env.local
+[00:29:24.106] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:09.001] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:23.746] Server  LOG       Reload env: .env.local
+[00:39:15.009] Server  LOG       Reload env: .env.local
+[00:39:56.857] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:31.576] Server  LOG       Reload env: .env.local
+[00:42:23.961] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:27.824] Server  LOG       Reload env: .env.local
+[00:48:04.308] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:18.827] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:09.895] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:53.562] Server  LOG     ✓ Compiled in 167ms
+[00:59:00.319] Server  LOG     ✓ Compiled in 121ms
+[00:59:12.527] Server  LOG     ✓ Compiled in 157ms
+[00:59:41.833] Server  LOG     ✓ Compiled in 41ms
+[00:59:51.733] Server  LOG     ✓ Compiled in 119ms
+[01:00:44.215] Server  LOG     ✓ Compiled in 68ms
+[01:02:19.803] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:02:33.089] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:07:27.528] Server  LOG     ✓ Compiled in 19ms
+[01:07:50.015] Server  LOG     ✓ Compiled in 81ms
+[01:08:16.092] Server  LOG     ✓ Compiled in 31ms
+[01:09:23.471] Server  LOG     ✓ Compiled in 59ms
+[01:09:29.033] Server  LOG     ✓ Compiled in 35ms
+[01:09:35.429] Server  LOG     ✓ Compiled in 37ms
+[01:09:40.688] Server  LOG     ✓ Compiled in 37ms
